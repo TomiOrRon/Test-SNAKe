@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace тест_змейки
 {
+    
     public class Snake
     {
         private List<Snake_point> body;

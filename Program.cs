@@ -58,13 +58,7 @@ public class Program
 
 
 
-public enum Direction
-{
-    UP,
-    DOWN,
-    LEFT,
-    RIGHT
-}
+
 
 
 

@@ -6,7 +6,11 @@ using System.Threading.Tasks;
 
 namespace тест_змейки
 {
-    internal class Direction
+    public enum Direction
     {
+        UP,
+        DOWN,
+        LEFT,
+        RIGHT
     }
 }
